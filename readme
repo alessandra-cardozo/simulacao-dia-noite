@@ -1,0 +1,41 @@
+Simulação Dia e Noite
+Este projeto simples demonstra uma transição visual entre os estados de dia e noite usando HTML, CSS e JavaScript (jQuery). O efeito é obtido ao alternar classes CSS que modificam as cores de fundo, posições de elementos (sol e lua) e visibilidade (estrelas).
+
+Funcionalidades
+Alternância entre temas de dia e noite com um clique.
+
+Animações suaves para a transição do sol, lua e estrelas.
+
+Design responsivo básico (embora otimizado para uma visualização em tela cheia).
+
+Tecnologias Utilizadas
+HTML5: Estrutura da página.
+
+CSS3: Estilização e animações (incluindo linear-gradient e @keyframes).
+
+JavaScript (jQuery): Manipulação do DOM para alternar as classes de tema.
+
+Google Fonts: Para a fonte 'Lato'.
+
+Como Executar o Projeto
+Salve os arquivos:
+
+Crie um novo arquivo chamado index.html.
+
+Copie e cole todo o código HTML (incluindo o CSS e o JavaScript dentro das tags <style> e <script> respectivamente) no arquivo index.html.
+
+Abra no Navegador:
+
+Localize o arquivo index.html em seu computador.
+
+Dê um duplo clique no arquivo, ou clique com o botão direito e selecione "Abrir com" e escolha seu navegador de preferência (Google Chrome, Mozilla Firefox, Microsoft Edge, etc.).
+
+Interação:
+
+Clique no botão de alternância (o interruptor com um círculo) na parte inferior da página para mudar entre os temas de dia e noite.
+
+Créditos
+Este projeto foi inspirado por várias outras simulações de dia e noite encontradas no CodePen.
+
+Licença
+Este projeto é de código aberto e está disponível sob a licença MIT. Sinta-se à vontade para modificar e usar para seus próprios fins.
